@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Panigrahi Electronics</title>
+  <style>
+    /* General */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: #222;
+      color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+    header nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    header nav a:hover {
+      color: #ffcc00;
+    }
+
+    /* Hero */
+    .hero {
+      background: url("images/hero-banner.jpg") no-repeat center center/cover;
+      min-height: 100vh; /* full screen height */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+    .hero h1 {
+      font-size: 32px;
+      margin: 10px 0;
+    }
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+    .btn {
+      background: #ffcc00;
+      padding: 10px 20px;
+      text-decoration: none;
+      color: #222;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #ffaa00;
+    }
+
+    /* Products */
+    .products {
+      padding: 40px;
+      text-align: center;
+    }
+    .products h2 {
+      margin-bottom: 25px;
+      font-size: 26px;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .product {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .product img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    .product h3 {
+      margin: 12px 0;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Panigrahi Electronics</div>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a> |
+      <a href="register.jsp">Register</a> |
+      <a href="login.html">Login</a> |
+      <a href="products.jsp">Products</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Panigrahi Electronics</h1>
+    <p>Explore our amazing electronics products – laptops, mobiles, and gadgets!</p>
+    <a href="products.html" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Product Showcase -->
+  <section class="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+
+      <div class="product">
+        <img src="images/laptop.jpg" alt="Laptop">
+        <h3>Laptop</h3>
+        <p>High-performance laptops for work and gaming.</p>
+        <a href="products.html" class="btn">Buy Now</a>
+      </div>
+
+      <div class="product">
+        <img src="images/mouse.jpg" alt="Mouse">
+        <h3>Wireless Mouse</h3>
+        <p>Ergonomic and stylish wireless mouse.</p>
+        <a href="products.html" class="btn">Buy Now</a>
+      </div>
+
+      <div class="product">
+        <img src="images/smartphone.jpg" alt="Smartphone">
+        <h3>Smartphone</h3>
+        <p>Latest smartphones with cutting-edge features.</p>
+        <a href="products.html" class="btn">Buy Now</a>
+      </div>
+
+      <div class="product">
+        <img src="images/headphones.jpg" alt="Headphones">
+        <h3>Headphones</h3>
+        <p>Crystal clear sound with noise cancellation.</p>
+        <a href="products.html" class="btn">Buy Now</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Panigrahi Electronics. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
